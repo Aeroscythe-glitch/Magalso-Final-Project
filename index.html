@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clark Jinwelle C. Magalso | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-gray-300">
+
+  <header class="bg-slate-950 p-4">
+    <nav class="flex flex-wrap gap-4 max-w-4xl mx-auto mb-4">
+      <a href="#about" class="text-blue-400">About</a>
+      <a href="#video" class="text-blue-400">Video</a>
+      <a href="#skills" class="text-blue-400">Skills</a>
+      <a href="#projects" class="text-blue-400">Projects</a>
+      <a href="#contact" class="text-blue-400">Contact</a>
+    </nav>
+    <div class="flex flex-wrap gap-4 max-w-4xl mx-auto">
+      <img src="images/profile.jpg" alt="Profile picture of Clark Jinwelle C. Magalso" class="w-40 h-40 object-cover rounded-lg">
+      <div>
+        <h1 class="text-4xl font-bold text-white mb-2">Clark Jinwelle C. Magalso</h1>
+        <p class="text-blue-400">IT student from Roxas City learning basic web building, design, and tech tools.</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="p-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-4">About Me</h2>
+    <p class="mb-4">I am from Roxas City, Capiz, studying IT at Filamer Christian University. I got into tech because I wanted to see how games, layouts, and websites work, and I stay motivated by finishing simple builds step by step.</p>
+    <h3 class="text-xl font-bold text-white mb-2">Currently into...</h3>
+    <ul class="list-disc ml-6">
+      <li>HTML5, CSS, and Tailwind CSS basics</li>
+      <li>Designing layouts and prototypes in Figma</li>
+      <li>Gaming, esports setups, and singing</li>
+    </ul>
+  </section>
+
+  <section id="video" class="p-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-4">Video Introduction</h2>
+    <p class="mb-4">Short 30-second max intro about me and what I made.</p>
+    <video controls class="w-full rounded-lg">
+      <source src="videos/intro.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section id="skills" class="p-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-4">Skills &amp; Tools</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <h3 class="text-xl font-bold text-blue-400 mb-2">Front-End</h3>
+        <ul><li>HTML5</li><li>CSS</li><li>Tailwind CSS</li></ul>
+      </div>
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <h3 class="text-xl font-bold text-blue-400 mb-2">Design</h3>
+        <ul><li>Figma</li><li>Basic layouts</li></ul>
+      </div>
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <h3 class="text-xl font-bold text-blue-400 mb-2">Tools</h3>
+        <ul><li>VS Code</li><li>Git &amp; GitHub</li><li>Vercel</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="p-6 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold text-white mb-4">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <img src="images/project1.jpg" alt="My Favorite Games gallery screenshot" onclick="openImg(this.src)" class="w-full rounded-lg mb-4 cursor-pointer hover:scale-105 transition">
+        <h3 class="text-xl font-bold text-white mb-2">My Favorite Games Gallery</h3>
+        <p class="mb-2">Photo gallery of games I play like Mobile Legends, Rules of Survival, and Roblox. Made it because it felt more fun and personal than a random class sample.</p>
+        <p class="mb-2"><span class="text-blue-400">Role:</span> Creator and coder</p>
+        <p><span class="text-blue-400">Tools:</span> HTML5, CSS, VS Code</p>
+      </div>
+
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <img src="images/project2.jpg" alt="Figma prototype screenshot" onclick="openImg(this.src)" class="w-full rounded-lg mb-4 cursor-pointer hover:scale-105 transition">
+        <h3 class="text-xl font-bold text-white mb-2">Figma Prototype</h3>
+        <p class="mb-2">Screen layout and flow prototype made in Figma to plan pages before building.</p>
+        <p class="mb-2"><span class="text-blue-400">Role:</span> Prototype designer</p>
+        <p><span class="text-blue-400">Tools:</span> Figma</p>
+      </div>
+
+      <div class="bg-slate-950 border border-blue-600 rounded-lg p-4">
+        <img src="images/project3.jpg" alt="Personal portfolio screenshot" onclick="openImg(this.src)" class="w-full rounded-lg mb-4 cursor-pointer hover:scale-105 transition">
+        <h3 class="text-xl font-bold text-white mb-2">Personal Portfolio</h3>
+        <p class="mb-2">One-page portfolio built with basic HTML5 and Tailwind CSS for ITE 1.</p>
+        <p class="mb-2"><span class="text-blue-400">Role:</span> Designer and coder</p>
+        <p><span class="text-blue-400">Tools:</span> HTML5, Tailwind CSS, GitHub, Vercel</p>
+      </div>
+
+    </div>
+  </section>
+
+   
+  <div id="lightbox" onclick="this.classList.add('hidden')" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center p-6 z-50">
+    <img id="lightbox-img" src="" alt="Expanded project preview" onclick="event.stopPropagation()" class="max-w-2xl w-full rounded-lg border-2 border-blue-600">
+  </div>
+
+  <footer id="contact" class="bg-slate-950 p-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold text-white mb-4">Contact</h2>
+      <p class="mb-4">Thanks for checking out my page. Feel free to reach out.</p>
+      <div class="flex flex-wrap gap-4 mb-4">
+        <a href="mailto:yourname@email.com" class="text-blue-400">cantigaclark@gmail.com</a>
+        <a href="https://github.com/Aeroscythe-glitch" class="text-blue-400">GitHub</a>
+      </div>
+      <p>&copy; 2026 Clark Jinwelle C. Magalso. ITE 1 Final Project.</p>
+    </div>
+  </footer>
+
+  <script>
+    function openImg(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
